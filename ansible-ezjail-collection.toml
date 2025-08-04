@@ -1,0 +1,7 @@
+[install]
+install = "True"
+target_repo = "~/IdeaProjects/AI-Career-Wishes-Backend-main/AI-Career-Wishes-Deploy/"
+collection_target_dir = "ansible/collections/ansible_collections"
+
+[collections]
+collections = ["./ronnyforberger/ezjail"]
