@@ -138,7 +138,6 @@ class FailedException(Exception):
     def __init__(self, msg):
         self.msg = msg
 
-
 def ezjail_admin(module, *params, **cmd_options):
     ''' execute ezjail-admin command '''
 

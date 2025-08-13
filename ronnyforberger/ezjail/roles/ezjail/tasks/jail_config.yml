@@ -1,0 +1,7 @@
+---
+
+- name: Configure ezjail
+  ansible.builtin.lineinfile:
+    line: "{{ item.config_settings }}"
+    path: "{{ ezjail_config_path }}/{{ item.name }}"
+  loop: "{{ backend_stack.applications.jails }}"
